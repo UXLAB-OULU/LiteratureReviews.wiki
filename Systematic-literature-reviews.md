@@ -22,4 +22,4 @@ _Papers contrasting the SLR with narrative reviews:_
 _Exemplary SLR studies_
 * Ghanbari, H., Vartiainen, T., & Siponen, M. (2018). Omission of Quality Software Development Practices: A Systematic Literature Review. ACM Computing Surveys (CSUR), 51(2), 38.
 * Cant, R. P., & Cooper, S. J. (2010). Simulation‐based learning in nurse education: systematic review. Journal of Advanced Nursing, 66(1), 3-15.
-
+* Häyrinen, K., Saranto, K., & Nykänen, P. (2008). Definition, structure, content, use and impacts of electronic health records: a review of the research literature. International Journal of Medical Informatics, 77(5), 291-304.
